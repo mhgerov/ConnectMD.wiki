@@ -11,13 +11,13 @@
 ### PUT /api/user
 
 request: JSON containing info from user form:
-* user_email
+* email
 * passwd (to be hashed)
 * first_name
 * last_name
 * date_of_birth: YYYY-MM-DD
-* user_address
-* user_plan
+* address
+* care_plan
 
 response: 200 if successful, error if not and JSON containing user_id
 
