@@ -12,7 +12,7 @@
 
 request: JSON containing info from user form:
 * user_email
-* passwd_hash? (Dependent on Auth library)
+* passwd (to be hashed)
 * first_name
 * last_name
 * date_of_birth: YYYY-MM-DD
