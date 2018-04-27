@@ -2,7 +2,8 @@
 
 ## PAGES
 
-* / = landing
+* / = landing (includes sign-in)
+* /signup = create new account
 * /home = user dashboard (includes upcoming appts, map, etc.)
 * /new-appointment = make an apointment form
 
