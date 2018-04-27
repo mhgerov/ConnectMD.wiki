@@ -12,14 +12,14 @@
 
 request: JSON containing info from user form:
 * email
-* passwd (to be hashed)
+* password (to be hashed)
 * first_name
 * last_name
 * date_of_birth: YYYY-MM-DD
 * address
 * care_plan
 
-response: 200 if successful, error if not and JSON containing user_id
+response: http status
 
 Creates a new user
 
